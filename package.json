@@ -1,0 +1,30 @@
+{
+	"name": "playwright-shenanigans",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"pw:test": "playwright test",
+		"pw:dev": "playwright test --ui",
+		"biome": "biome check 2>&1 --formatter-enabled=true --error-on-warnings --write .",
+		"biome:check": "biome check 2>&1 --error-on-warnings ."
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/kszejdewik/playwright-shenanigans.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/kszejdewik/playwright-shenanigans/issues"
+	},
+	"homepage": "https://github.com/kszejdewik/playwright-shenanigans#readme",
+	"devDependencies": {
+		"@biomejs/biome": "2.5.0",
+		"@faker-js/faker": "^10.5.0",
+		"@playwright/test": "^1.60.0",
+		"@types/node": "^25.9.3",
+		"playwright": "^1.60.0"
+	}
+}
